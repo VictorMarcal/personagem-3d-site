@@ -10,6 +10,20 @@
 // screencap`) a pedido, nunca inventados.
 const APP_CHANGELOG = [
   {
+    version: "v0.1.17",
+    title: "Pódio mensal e perfil de outros jogadores",
+    changes: [
+      "Novo: pódio mensal - vê quem ficou em 1º, 2º e 3º lugar do mês passado, numa aba nova dentro das Medalhas.",
+      "Novo: toca no nome de outro jogador no Leaderboard para veres o nível e as medalhas dele.",
+      "Novo: elevação ao vivo durante o treino, com recordes separados por corrida e por caminhada.",
+      "Novo: o lembrete de pesagem chega agora como notificação a sério no telemóvel, mesmo com a app fechada.",
+      "Melhorado: visualizador de medalhas aberto a todas, com descrições mais claras.",
+      "Corrigido: o resumo no fim do treino podia falhar a aparecer, ou vir com o texto desalinhado - já não acontece.",
+      "Corrigido: o visualizador de medalhas e o perfil de outro jogador podiam falhar a abrir na primeira vez - já não acontece.",
+    ],
+    screenshots: [],
+  },
+  {
     version: "v0.1.16",
     title: "Leaderboard mais estável",
     changes: [
