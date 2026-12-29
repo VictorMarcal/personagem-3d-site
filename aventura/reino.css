@@ -2,7 +2,7 @@
 *{box-sizing:border-box}
 :root{--ink:#19392c;--orange:#983e20;--gold:#efd29a;--line:#c8ab74;--type:Germania,Georgia,serif}
 html{scroll-padding-top:1rem}
-body{margin:0;color:var(--ink);font:18px/1.6 Georgia,serif;background:radial-gradient(ellipse at 30% 0,#fff9e6,transparent 58%),linear-gradient(100deg,#efdbaf,#fff6de 40%,#f4e3bf)}
+body{margin:0;color:var(--ink);font:21px/1.48 var(--type);background:radial-gradient(ellipse at 30% 0,#fff9e6,transparent 58%),linear-gradient(100deg,#efdbaf,#fff6de 40%,#f4e3bf)}
 a{color:inherit;text-underline-offset:.2em}
 a:hover{text-decoration:underline}
 header,footer,.band,#testar{background:#163629;color:#fff4d7}
@@ -21,8 +21,8 @@ h1{font-size:clamp(60px,7vw,98px)}
 em{color:var(--orange);font-style:normal;white-space:nowrap}
 h3{font-size:28px;margin-top:1em}
 p{margin:.5em 0 1.15em}
-.eyebrow,.fine,small,footer,label,#estado{font:16px/1.55 system-ui,sans-serif}
-.eyebrow{font-weight:bold;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.eyebrow,.fine,small,footer,label,#estado{font:18px/1.45 var(--type)}
+.eyebrow{font-weight:normal;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
 .hero p:not(.eyebrow){font-size:22px;max-width:49ch}
 .button,button{display:inline-block;font:23px var(--type);color:white;background:var(--orange);border:0;border-radius:9px;box-shadow:0 3px 0 #652e17;padding:15px 25px;cursor:pointer}
 button:disabled{opacity:.6;cursor:progress}
@@ -42,11 +42,11 @@ figcaption{font:26px var(--type);margin-top:10px}
 #testar>div{max-width:570px;margin:auto}
 #testar .eyebrow{color:var(--gold)}
 form{text-align:left;max-width:460px;margin:auto}
-input:not([hidden]){display:block;width:100%;font:18px system-ui;padding:14px;border:1px solid var(--line);border-radius:7px;margin:6px 0 15px}
+input:not([hidden]){display:block;width:100%;font:21px var(--type);padding:14px;border:1px solid var(--line);border-radius:7px;margin:6px 0 15px}
 form button{width:100%;margin-top:10px}
 #pedido button{background:var(--gold);color:var(--ink)}
 footer{padding:30px 0;border-top:1px solid #a08859}
-footer small{display:block;margin:20px auto 0;color:#ebd5ac;font-size:13px}
+footer small{display:block;margin:20px auto 0;color:#ebd5ac;font-size:16px}
 article,dialog{background:#fff8e6;border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:clamp(20px,5vw,62px);overflow-wrap:anywhere}
 article{width:min(90%,820px);margin:45px auto}
 article h1{font-size:clamp(40px,6vw,65px)}
@@ -63,9 +63,9 @@ nav{min-height:68px;gap:5px;font-size:17px}
 .brand img{width:35px;height:35px}
 .hero,.pair{grid-template-columns:1fr;gap:36px;padding:38px 0}
 .hero{text-align:center}
-.hero p:not(.eyebrow){font-size:19px;margin-inline:auto}
+.hero p:not(.eyebrow){font-size:21px;margin-inline:auto}
 .portrait{max-width:255px}
-.band{font-size:15px;line-height:1.2;gap:3%}
+.band{font-size:17px;line-height:1.2;gap:3%}
 .band div{flex:1}
 .band strong{font-size:30px;margin-bottom:6px}
 .phones{order:2;max-width:450px;justify-self:center}
@@ -76,4 +76,5 @@ footer .brand{width:100%}
 footer div{gap:16px}
 #mapa{padding:35px 0}
 }
-@media(max-width:360px){.brand img{display:none}.gold{font-size:15px}.hero h1{font-size:48px}}
+@media(max-width:360px){.brand img{display:none}.gold{font-size:16px}.hero h1{font-size:48px}}
+input,textarea,select,button{font-family:var(--type)}
