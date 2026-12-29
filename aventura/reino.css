@@ -32,8 +32,8 @@ button:hover,.button:hover{background:#78351b}
 .phones{display:flex;align-items:center;justify-content:center;gap:3%}
 .phones img{width:46%;border-radius:14px;box-shadow:0 0 0 4px var(--ink),0 10px 24px #53391a44}
 .phones img+img{margin-top:16%}
-#mapa{text-align:center;border-top:1px solid var(--line);padding:58px 0}
-#mapa p{max-width:70ch;margin:1em auto}
+#mapa,#privacidade{text-align:center;border-top:1px solid var(--line);padding:58px 0}
+#mapa p,#privacidade p{max-width:70ch;margin:1em auto}
 .maps{display:flex;gap:2%;margin:2em auto}
 figure{margin:0;flex:1}
 figure img{display:block;width:100%;border-radius:12px;border:2px solid #b2945d}
@@ -74,7 +74,7 @@ figure:first-child{grid-column:span 2}
 figcaption{font-size:22px}
 footer .brand{width:100%}
 footer div{gap:16px}
-#mapa{padding:35px 0}
+#mapa,#privacidade{padding:35px 0}
 }
 @media(max-width:360px){.brand img{display:none}.gold{font-size:16px}.hero h1{font-size:48px}}
 input,textarea,select,button{font-family:var(--type)}
